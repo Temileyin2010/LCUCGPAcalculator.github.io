@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CGPA Calculator — Semester GPA &amp; Cumulative Grade Tracker</title>
+    <meta name="description" content="A fast, mobile-friendly GPA and CGPA calculator for students with multi-semester tracking, local storage, and PDF export.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="img/gif" href="logo.jpg">
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <header class="topbar no-print">
+        <div class="topbar-inner">
+          <button class="wordmark" type="button" data-tab="overview">CGPA Calculator</button>
+          <nav class="desktop-nav" aria-label="Primary navigation">
+            <button type="button" data-tab="overview">Overview</button>
+            <button type="button" data-tab="courses">Courses</button>
+            <button type="button" data-tab="results">Results</button>
+            <button type="button" data-tab="scale">Grade Scale</button>
+          </nav>
+          <button class="button button-dark header-print" type="button" data-action="print">
+            <span class="icon" aria-hidden="true">▣</span><span>Save PDF</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="screen-content" class="page-wrap no-print" tabindex="-1"></main>
+
+      <section id="print-report" class="print-only" aria-label="CGPA academic summary report"></section>
+
+      <footer class="footer no-print">
+        <div>© 2026 — Built by Group 22 · CSC 101 Project</div>
+      </footer>
+
+      <nav class="mobile-nav no-print" aria-label="Mobile navigation">
+        <button type="button" data-tab="overview"><span class="nav-icon">⌂</span><span>Home</span></button>
+        <button type="button" data-tab="courses"><span class="nav-icon">▦</span><span>Courses</span></button>
+        <button type="button" data-tab="results"><span class="nav-icon">▥</span><span>Results</span></button>
+        <button type="button" data-tab="scale"><span class="nav-icon">▤</span><span>Scale</span></button>
+      </nav>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
